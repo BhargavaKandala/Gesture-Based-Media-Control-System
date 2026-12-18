@@ -110,7 +110,7 @@ The application also provides visual feedback by drawing hand landmarks, connect
 
 - The application is designed for Windows because system volume control uses PyCAW.
 - Keep your hands visible within the webcam frame for reliable tracking.
-- Good lighting and a clear background can improve detection.
+- Good lighting and a clear background can improve detection of Gestures.
 - Some gestures are subject to a short cooldown to prevent repeated accidental commands.
 
 ## Author
